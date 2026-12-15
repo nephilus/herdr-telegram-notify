@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.6
+
+- Maintenance release: no sender, configuration, or alert-format changes.
+- Run CI on Node.js 22, 24, and 26, with a five-minute job timeout and
+  superseded-run cancellation.
+- Update pinned `actions/checkout` to v7.0.1 and `actions/setup-node` to v7.2.0.
+- Add weekly grouped Dependabot updates for the SHA-pinned workflow actions.
+- Verify the suite on Node.js 26.13.1; refresh version references in the README,
+  marketplace notes, and validation record.
+
 ## 0.1.5
 
 - Add the event tab's sanitized name and stable ID between the workspace and pane rows.

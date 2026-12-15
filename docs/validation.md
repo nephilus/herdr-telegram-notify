@@ -3,6 +3,14 @@
 Validated on Linux/WSL2 with Herdr 0.9.1 and Node.js 22.23.2.
 This is an experimental release, not a claim of lossless notification delivery.
 
+## 0.1.6 maintenance validation
+
+No sender, event-filter, or alert-format changes. The dependency-free suite
+passed all 17 subtests on Node.js 26.13.1. The GitHub workflow now runs Node 22,
+24, and 26 with pinned `actions/checkout` v7.0.1 and `actions/setup-node`
+v7.2.0, and Dependabot keeps those pins current. No live Telegram message was
+sent.
+
 The live transport results below were obtained with `0.1.0`. Release `0.1.1`
 changes only naming, package-version metadata, and documentation; the sender
 and its tests are unchanged. It does not claim another live Telegram trial.
@@ -59,7 +67,7 @@ The suite uses a local HTTP server and a temporary Herdr CLI fixture. It covers:
 - absent/disabled config and unsafe/group config rejection;
 - Telegram rejection, rate limiting, redirect refusal, a stalled request deadline, non-JSON responses, and redacted network errors.
 
-The GitHub workflow repeats the suite on Node 22 and 24 without installing dependencies.
+The GitHub workflow repeats the suite on Node 22, 24, and 26 without installing dependencies.
 Workflow run results, rather than this document, are authoritative for each commit.
 
 ## Real Herdr and Telegram smoke test

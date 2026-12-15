@@ -4,7 +4,7 @@ An agent-neutral, send-only [Herdr](https://herdr.dev/) plugin that sends a shor
 
 An independent community plugin, separate from the [Agent Telegram Notify example](https://github.com/ogulcancelik/herdr-plugin-examples/tree/main/agent-telegram-notify). This package provides outbound alerts only: no callback watcher, remote commands, or approval buttons. It is not an official Herdr plugin.
 
-Version `0.1.5` is experimental. It is not a stable or fully certified integration.
+Version `0.1.6` is experimental. It is not a stable or fully certified integration.
 Validation covered the real Herdr hook and three accepted Telegram API sends. Phone display and long-running reliability are not certified; see [validation evidence](docs/validation.md).
 
 **Want alerts while viewing the agent's tab?** Set `"notifyOnIdle": true` in your private JSON config. Herdr can report seen-pane completion as `idle` rather than `done`. This option forwards those events as “agent is idle,” including other idle events such as startup or acknowledgement of a finished pane. It defaults to `false`.
@@ -45,7 +45,7 @@ currently focused tab.
 ## Requirements
 
 - Linux
-- Node.js 22 or newer
+- Node.js 22 or newer (tested on 22, 24, and 26)
 - Herdr 0.9.1 or newer
 - A private Telegram bot and a private chat with that bot
 
@@ -56,7 +56,7 @@ Herdr’s plugin commands are user-wide. A linked or installed plugin is availab
 Install the tagged release from GitHub and review Herdr’s interactive preview before accepting it:
 
 ```sh
-herdr plugin install nephilus/herdr-telegram-notify --ref v0.1.5
+herdr plugin install nephilus/herdr-telegram-notify --ref v0.1.6
 ```
 
 The plugin runs as ordinary user code. Read the manifest and source before accepting an install from any plugin author; see [Herdr’s plugin security guidance](https://herdr.dev/docs/plugins/#trust-and-security).
@@ -222,7 +222,7 @@ A disabled or missing config causes the plugin to skip metadata lookup and netwo
 There is no separate update command for a GitHub-managed plugin. Re-run the same install command with the desired release ref to refresh it:
 
 ```sh
-herdr plugin install nephilus/herdr-telegram-notify --ref v0.1.5
+herdr plugin install nephilus/herdr-telegram-notify --ref v0.1.6
 ```
 
 To remove the GitHub-managed installation, unregister it and remove its managed checkout with:
